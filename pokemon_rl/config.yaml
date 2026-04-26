@@ -1,0 +1,43 @@
+bizhawk:
+  host: "127.0.0.1"
+  port: 12345
+  timeout: 10
+  save_state_path: "C:/BizHawk/States/fire_red_start.State"
+
+training:
+  total_timesteps: 10_000_000
+  checkpoint_every: 50_000
+  max_steps_per_episode: 50000
+  log_dir: "C:/pokemon_rl/logs"
+  model_dir: "C:/pokemon_rl/models"
+
+ppo:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+rewards:
+  earn_badge: 50.0
+  level_up: 2.0
+  defeat_elite_four: 100.0
+  defeat_champion: 500.0
+  new_location: 1.0
+  win_trainer_battle: 5.0
+  win_gym_battle: 20.0
+  survive_low_hp: 1.5
+  pokemon_faint: -10.0
+  full_blackout: -100.0
+  step_penalty: -0.001
+  hp_shape_coefficient: 0.002
+
+wandb:
+  project: "pokemon-fire-red-rl"
+  run_name: "run_001"
+  entity: null

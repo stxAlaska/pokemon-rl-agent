@@ -1,0 +1,11 @@
+# Install PyTorch separately first:
+# pip install torch==2.3.1+cpu --index-url https://download.pytorch.org/whl/cpu
+#
+# Then install the rest:
+# pip install -r requirements.txt
+
+stable-baselines3==2.3.2
+gymnasium==0.29.1
+numpy==1.26.4
+wandb==0.17.0
+pyyaml==6.0.1
